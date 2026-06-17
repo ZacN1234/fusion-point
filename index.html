@@ -127,7 +127,28 @@
           ]
         },
         {"@type": "MenuSection", "name": "Kids Menu"},
-        {"@type": "MenuSection", "name": "Catering"}
+        {
+          "@type": "MenuSection",
+          "name": "Catering",
+          "hasMenuItem": [
+            {"@type": "MenuItem", "name": "Breakfast Baskets", "offers": {"@type": "Offer", "price": "18", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Fruit Platters", "offers": {"@type": "Offer", "price": "18", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Crudités Platter", "offers": {"@type": "Offer", "price": "18", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Cheese & Fruit Platter", "offers": {"@type": "Offer", "price": "24", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Sandwich Platter", "offers": {"@type": "Offer", "price": "18", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Meat Platter", "offers": {"@type": "Offer", "price": "28", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Antipasto Platter", "offers": {"@type": "Offer", "price": "32", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Thai Beef Salad", "offers": {"@type": "Offer", "price": "85", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Cajun Chicken Salad", "offers": {"@type": "Offer", "price": "85", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Caesar Salad", "offers": {"@type": "Offer", "price": "65", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Greek Salad", "offers": {"@type": "Offer", "price": "70", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Garden Salad", "offers": {"@type": "Offer", "price": "55", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Beef Lasagna", "offers": {"@type": "Offer", "price": "180", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Vegetarian Lasagna", "offers": {"@type": "Offer", "price": "180", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Spinach & Ricotta Lasagna", "offers": {"@type": "Offer", "price": "180", "priceCurrency": "AUD"}},
+            {"@type": "MenuItem", "name": "Dessert Platter", "offers": {"@type": "Offer", "price": "18", "priceCurrency": "AUD"}}
+          ]
+        }
       ]
     },
     "amenityFeature": [
@@ -303,12 +324,21 @@
       "@type": "OfferCatalog",
       "name": "Catering Menu",
       "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Breakfast & Fruit Platters"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Grazing Platters"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Salad Bowls"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Canapes"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Hot Dishes"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dessert Platters"}}
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Breakfast Baskets", "description": "Muffins, friands, banana bread, biscuits, mini danishes, pastry, fresh fruit garnish"}, "price": "18", "priceCurrency": "AUD", "unitText": "per person"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Fruit Platters", "description": "Fresh exotic fruits of the season, cut fresh"}, "price": "18", "priceCurrency": "AUD", "unitText": "per person"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Crudités Platter", "description": "Fresh crisp veggie sticks & breads with homemade dips"}, "price": "18", "priceCurrency": "AUD", "unitText": "per person"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cheese & Fruit Platter", "description": "Brie, tasty cheddar, creamy blue with fresh fruits, dried fruits & nuts"}, "price": "24", "priceCurrency": "AUD", "unitText": "per person"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sandwich Platter", "description": "Smoked salmon, turkey breast, chicken breast, leg ham, char-grilled vegetables on gourmet breads"}, "price": "18", "priceCurrency": "AUD", "unitText": "per sandwich"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Meat Platter", "description": "Grilled chicken breast, roast beef, turkey breast, salami & ham with condiments"}, "price": "28", "priceCurrency": "AUD", "unitText": "per person"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Antipasto Platter", "description": "Italian & Spanish meats, leg ham, smoked salmon, cheese, olives, char grilled veggies"}, "price": "32", "priceCurrency": "AUD", "unitText": "per person"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Thai Beef Salad", "description": "Beef on mixed Thai vegetables, salad & noodles. Serves 4-6"}, "price": "85", "priceCurrency": "AUD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cajun Chicken Salad", "description": "Seasoned chicken fillets on mixed lettuce. Serves 4-6"}, "price": "85", "priceCurrency": "AUD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Caesar Salad", "description": "Cos lettuce, crispy bacon, croutons, shaved parmesan. Serves 4-6"}, "price": "65", "priceCurrency": "AUD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Greek Salad", "description": "Cherry tomatoes, cucumber, Spanish onion, feta. Serves 4-6"}, "price": "70", "priceCurrency": "AUD"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Beef Lasagna", "description": "Homemade with premium wagyu beef mince in rich Italian tomato sauce. Serves 10"}, "price": "180", "priceCurrency": "AUD", "unitText": "per tray"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Vegetarian Lasagna", "description": "Char grilled vegetables in rich Italian tomato sauce. Serves 10"}, "price": "180", "priceCurrency": "AUD", "unitText": "per tray"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Spinach & Ricotta Lasagna", "description": "Homemade spinach & ricotta in rich Italian tomato sauce. Serves 10"}, "price": "180", "priceCurrency": "AUD", "unitText": "per tray"},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dessert Platter", "description": "Chocolate brownies, orange & almond slices, sticky date pudding, tarts, cheesecakes, friands and muffins"}, "price": "18", "priceCurrency": "AUD", "unitText": "per person"}
       ]
     }
   }
@@ -782,8 +812,8 @@
 
     .catering-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
       margin-bottom: 48px;
     }
 
@@ -820,6 +850,66 @@
     .catering-item p {
       font-size: 0.85rem;
       color: #888;
+    }
+
+    .catering-menu-divider {
+      border: none;
+      border-top: 1px solid rgba(212,168,83,0.15);
+      margin: 16px 0;
+    }
+
+    .catering-menu-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: left;
+    }
+
+    .catering-menu-list li {
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(245,245,245,0.04);
+    }
+
+    .catering-menu-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .catering-menu-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .catering-menu-item-name {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #f0f0f0;
+    }
+
+    .catering-menu-item-price {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      color: #d4a853;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .catering-menu-item-desc {
+      font-size: 0.78rem;
+      color: #888;
+      line-height: 1.5;
+      margin-top: 3px;
+    }
+
+    .catering-menu-note {
+      font-size: 0.78rem;
+      color: #d4a853;
+      font-style: italic;
+      margin-top: 10px;
+      text-align: left;
     }
 
     .catering-cta {
@@ -1238,7 +1328,7 @@
       .hero-stats { gap: 28px; flex-wrap: wrap; }
 
       .menu-grid { grid-template-columns: 1fr; }
-      .catering-grid { grid-template-columns: 1fr 1fr; }
+      .catering-grid { grid-template-columns: 1fr; }
       .testimonials-grid { grid-template-columns: 1fr; }
       .faq-grid { grid-template-columns: 1fr; }
       .contact-grid { grid-template-columns: 1fr; }
@@ -1257,7 +1347,6 @@
       .hero-buttons { flex-direction: column; }
       .hero-buttons .btn { text-align: center; }
       .about-features { grid-template-columns: 1fr; }
-      .catering-grid { grid-template-columns: 1fr; }
       .catering-cta .btn { display: block; margin: 8px auto; max-width: 250px; text-align: center; }
       .gallery-grid { grid-template-columns: repeat(2, 1fr); }
       .gallery-grid img { height: 160px; }
@@ -1454,7 +1543,7 @@
   <div class="container">
     <div class="section-label">Events &amp; Functions</div>
     <h2 class="section-title">Your Event. Our Kitchen.</h2>
-    <p class="section-subtitle">Fusion Point offers full catering services across Sydney's Northern Beaches, from corporate breakfasts and office lunches to birthday celebrations and private events.</p>
+    <p class="section-subtitle">Full catering menus with pricing below. From corporate breakfasts and office lunches to birthday celebrations and private events across Sydney's Northern Beaches.</p>
 
     <div class="catering-grid">
       <div class="catering-item">
@@ -1462,6 +1551,23 @@
         <div class="catering-item-body">
           <h3>Breakfast &amp; Fruit Platters</h3>
           <p>Seasonal fruit cut fresh that morning, flaky pastries, and breakfast spreads that make the 8 AM meeting actually worth attending.</p>
+          <hr class="catering-menu-divider">
+          <ul class="catering-menu-list">
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Breakfast Baskets</span>
+                <span class="catering-menu-item-price">$18/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Muffins, friands, banana bread, biscuits, mini danishes, pastry, fresh fruit garnish. Platters for 4 people or more.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Fruit Platters</span>
+                <span class="catering-menu-item-price">$18/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Fresh exotic fruits of the season, cut fresh. Platters for 4 people or more.</div>
+            </li>
+          </ul>
         </div>
       </div>
       <div class="catering-item">
@@ -1469,13 +1575,110 @@
         <div class="catering-item-body">
           <h3>Grazing Platters</h3>
           <p>Artisan cheeses, cured meats, olives, dips and all the good bits &mdash; built to be picked at, fought over, and demolished.</p>
+          <hr class="catering-menu-divider">
+          <ul class="catering-menu-list">
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Crudit&eacute;s Platter</span>
+                <span class="catering-menu-item-price">$18/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Fresh crisp veggie sticks &amp; breads served with homemade dips including hummus, pesto, guacamole &amp; baba ghanoush. Min 4 people.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Cheese &amp; Fruit Platter</span>
+                <span class="catering-menu-item-price">$24/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Brie, tasty cheddar, creamy blue garnished with fresh fruits of the season, dried fruits &amp; nuts and crackers. Min 4 people.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Sandwich Platter</span>
+                <span class="catering-menu-item-price">$18/sandwich</span>
+              </div>
+              <div class="catering-menu-item-desc">Smoked salmon, turkey breast, chicken breast, leg ham, char-grilled vegetables, grilled chicken. Available on gourmet breads, tortilla wraps, Turkish, or gluten-free options. Min 4 people.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Meat Platter</span>
+                <span class="catering-menu-item-price">$28/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Grilled chicken breast, roast beef, turkey breast, salami &amp; ham. Garnished with olives, condiments &amp; selection of pickled vegetables. Min 4 people.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Antipasto Platter</span>
+                <span class="catering-menu-item-price">$32/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Selection of classic Italian &amp; Spanish meats, leg ham, smoked salmon, cheese, chilli stuffed olives, char grilled veggies, homemade hummus. Min 4 people.</div>
+            </li>
+          </ul>
         </div>
       </div>
       <div class="catering-item">
         <img src="images/4_orig.png" alt="Fresh salad bowl from Fusion Point catering Manly" class="catering-item-img" loading="lazy">
         <div class="catering-item-body">
           <h3>Salad Bowls</h3>
-          <p>Bright, crunchy, made-that-day salads that prove healthy catering doesn't have to be boring.</p>
+          <p>Bright, crunchy, made-that-day salads that prove healthy catering doesn't have to be boring. All salad bowls serve 4&ndash;6 people.</p>
+          <hr class="catering-menu-divider">
+          <ul class="catering-menu-list">
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Thai Beef Salad</span>
+                <span class="catering-menu-item-price">$85</span>
+              </div>
+              <div class="catering-menu-item-desc">Beef on a bed of mixed Thai vegetables, salad &amp; noodles with Thai dressing.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Cajun Chicken Salad</span>
+                <span class="catering-menu-item-price">$85</span>
+              </div>
+              <div class="catering-menu-item-desc">Seasoned chicken fillets on mixed lettuce with cucumber, tomatoes &amp; coriander salsa.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Caesar Salad</span>
+                <span class="catering-menu-item-price">$65</span>
+              </div>
+              <div class="catering-menu-item-desc">Cos lettuce, crispy bacon, homemade croutons, shaved parmesan &amp; Fusion's homemade dressing. Add chicken $6/head or salmon $6/head.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Prosciutto, Pear &amp; Walnut</span>
+                <span class="catering-menu-item-price">$85</span>
+              </div>
+              <div class="catering-menu-item-desc">Rocket, cherry tomatoes, Spanish onions &amp; blue cheese in a light balsamic dressing.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Spinach &amp; Roast Pumpkin</span>
+                <span class="catering-menu-item-price">$65</span>
+              </div>
+              <div class="catering-menu-item-desc">Baby spinach, cherry tomatoes, roast pumpkin &amp; pine nuts in a light dressing. Add chicken $4/head.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Tabouli Salad</span>
+                <span class="catering-menu-item-price">$85</span>
+              </div>
+              <div class="catering-menu-item-desc">Chopped parsley, Spanish onion, tomatoes, shallots tossed with soaked crushed wheat, olive oil and lemon juice.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Greek Salad</span>
+                <span class="catering-menu-item-price">$70</span>
+              </div>
+              <div class="catering-menu-item-desc">Cherry tomatoes, cucumber, Spanish onion, mixed lettuce and feta with olive oil dressing.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Garden Salad</span>
+                <span class="catering-menu-item-price">$55</span>
+              </div>
+              <div class="catering-menu-item-desc">Cherry tomatoes, cucumber, Spanish onion, mixed lettuce, shredded carrot. Add avocado $4/head.</div>
+            </li>
+          </ul>
         </div>
       </div>
       <div class="catering-item">
@@ -1483,13 +1686,39 @@
         <div class="catering-item-body">
           <h3>Canap&eacute;s</h3>
           <p>Bite-sized, beautifully presented, and gone in seconds. The kind of starters that make your guests ask "who did the food?"</p>
+          <hr class="catering-menu-divider">
+          <p class="catering-menu-note">Contact us for our current canap&eacute; menu and pricing.</p>
         </div>
       </div>
       <div class="catering-item">
         <img src="images/6_orig.png" alt="Hot dishes from Fusion Point catering Manly" class="catering-item-img" loading="lazy">
         <div class="catering-item-body">
           <h3>Hot Dishes</h3>
-          <p>Hearty mains served hot and ready &mdash; lasagne, slow-cooked meats, and the kind of food that turns a function into a feast.</p>
+          <p>Hearty mains served hot and ready &mdash; lasagne, slow-cooked meats, and the kind of food that turns a function into a feast. All trays serve 10 people.</p>
+          <hr class="catering-menu-divider">
+          <ul class="catering-menu-list">
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Beef Lasagna</span>
+                <span class="catering-menu-item-price">$180/tray</span>
+              </div>
+              <div class="catering-menu-item-desc">Homemade with premium wagyu beef mince, cooked in a rich Italian tomato sauce.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Vegetarian Lasagna</span>
+                <span class="catering-menu-item-price">$180/tray</span>
+              </div>
+              <div class="catering-menu-item-desc">Char grilled vegetables (eggplant, zucchini, tomatoes, capsicum) in a rich Italian tomato sauce.</div>
+            </li>
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Spinach &amp; Ricotta Lasagna</span>
+                <span class="catering-menu-item-price">$180/tray</span>
+              </div>
+              <div class="catering-menu-item-desc">Homemade spinach &amp; ricotta, cooked in a rich Italian tomato sauce.</div>
+            </li>
+          </ul>
         </div>
       </div>
       <div class="catering-item">
@@ -1497,6 +1726,16 @@
         <div class="catering-item-body">
           <h3>Dessert Platters</h3>
           <p>Brownies, tarts, and sweet bites to close the deal. Because no celebration is complete without something to fight over.</p>
+          <hr class="catering-menu-divider">
+          <ul class="catering-menu-list">
+            <li>
+              <div class="catering-menu-item-header">
+                <span class="catering-menu-item-name">Dessert Platter</span>
+                <span class="catering-menu-item-price">$18/head</span>
+              </div>
+              <div class="catering-menu-item-desc">Homemade assortment of chocolate brownies, orange &amp; almond slices, sticky date pudding, carrot slices, lemon lime tarts, cheesecakes, friands and muffins. Min 4 people.</div>
+            </li>
+          </ul>
         </div>
       </div>
     </div>
